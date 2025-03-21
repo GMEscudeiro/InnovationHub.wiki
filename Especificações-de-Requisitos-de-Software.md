@@ -40,15 +40,15 @@ RF8: Como investidor, avaliar a área de negócio.
 * RN14: A avaliação será obrigatória para permitir o fechamento da negociação.
 ***
 ### Requisitos não Funcionais
-RNF1: Garantir que todos os anúncios sejam armazenados corretamente.
-RNF2: As contas dos usuários serão protegidas por senhas e ADF (Autenticação de dois fatores).
-RNF3: A plataforma deve estar disponível 99,9% do tempo. 
-RNF4: A plataforma deve ter fácil acesso e uma interface agradável.
-RNF5: A plataforma deverá funcionar nos sistemas operacionais: Android, IOS, MacOS, Windows e Linux
-RNF6: O sistema será hospedado na nuvem, garantindo acesso pela internet.
-RNF7: O desenvolvimento será feito pelas linguagens, HTML, CSS, JavaScript
-RNF8: O sistema deverá conter um banco de dados para armazenar os dados dos usuários e os anúncios
-RNF9: A plataforma deverá atender a LGPD
-RNF10: Garantir que os usuários mantenham respeito mútuo durante as negociações
-RNF11: O serviço de feedback deve garantir a honestidade na avaliação do outro usuário.
+* RNF1: Garantir que todos os anúncios sejam armazenados corretamente.
+* RNF2: As contas dos usuários serão protegidas por senhas e ADF (Autenticação de dois fatores).
+* RNF3: A plataforma deve estar disponível 99,9% do tempo. 
+* RNF4: A plataforma deve ter fácil acesso e uma interface agradável.
+* RNF5: A plataforma deverá funcionar nos sistemas operacionais: Android, IOS, MacOS, Windows e Linux
+* RNF6: O sistema será hospedado na nuvem, garantindo acesso pela internet.
+* RNF7: O desenvolvimento será feito pelas linguagens, HTML, CSS, JavaScript
+* RNF8: O sistema deverá conter um banco de dados para armazenar os dados dos usuários e os anúncios
+* RNF9: A plataforma deverá atender a LGPD
+* RNF10: Garantir que os usuários mantenham respeito mútuo durante as negociações
+* RNF11: O serviço de feedback deve garantir a honestidade na avaliação do outro usuário.
 
