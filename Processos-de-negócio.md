@@ -1,4 +1,4 @@
-# Processos de negócio
+# Processos de negócio da InnovationHub
 Nosso projeto possuí foco na acessibilidade do usuário, utilizar nossa plataforma deve ser simples e eficiente, por isso projetamos processos de negócios adaptados com esses objetivos.
 
 ***
