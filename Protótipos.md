@@ -1,4 +1,4 @@
-## Protótipos
+
 
 ## Cadastro de Anunciante
 ![image](https://github.com/user-attachments/assets/d04cef10-3967-4bf1-8aab-331d30d8ad66)
