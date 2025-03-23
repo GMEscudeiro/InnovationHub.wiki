@@ -2,11 +2,13 @@
 
 ## Cadastro de Anunciante
 ![image](https://github.com/user-attachments/assets/d04cef10-3967-4bf1-8aab-331d30d8ad66)
-![image](https://github.com/user-attachments/assets/5edc8d10-9005-4c1c-9d1b-e73a37062a68)
+![image](https://github.com/user-attachments/assets/fa81d27d-b376-446f-95ac-64c95e4e22a4)
+
 ***
 ## Cadastro do Investidor
 ![image](https://github.com/user-attachments/assets/f7139bae-2c6a-45de-a4b0-acbcd80afb86)
-![image](https://github.com/user-attachments/assets/9d76d5bc-fb09-465d-b96d-ab724cf040a7)
+![image](https://github.com/user-attachments/assets/5bff75b2-2582-4a34-b18a-95e9a8c3fdd4)
+
 ***
 ## Catálogo de empresas e negócios para o investidor
 ![image](https://github.com/user-attachments/assets/38b3dcb3-d989-4330-9006-5db49a5963d1)
