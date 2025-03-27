@@ -13,4 +13,4 @@ Em nosso projeto buscamos suprir um problema de acessibilidade presente no merca
 ### Integrantes
 * Guilherme Escudeiro RA: 24.123.005-1
 * Lucas Cabral RA: 24.123.032-5
-* Gustavo Atui RA: 24.123.
+* Gustavo Atui RA: 24.123.072-1
