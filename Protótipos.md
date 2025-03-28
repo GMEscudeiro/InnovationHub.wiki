@@ -22,5 +22,9 @@
 ## Página de feedback
 ![image](https://github.com/user-attachments/assets/e3cd5dd6-9f2c-4f6d-8b62-4639db0424ee)
 ***
-## Página de pagamento
+## Página de realizar o investimento 
 ![image](https://github.com/user-attachments/assets/47029433-d88b-4752-8a9c-6a0f8c3e6e04)
+***
+## Página pagamento da taxa do anunciante
+![image](https://github.com/user-attachments/assets/25a6c11b-d78c-40ed-99dc-466bda0f82a1)
+
