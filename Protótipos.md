@@ -20,4 +20,7 @@
 ![image](https://github.com/user-attachments/assets/0f8441c1-3dcb-4175-89a9-f32d4db10085)
 ***
 ## Página de feedback
-![image](https://github.com/user-attachments/assets/c364be86-3fe4-462f-86ad-0a8424a48240)
+![image](https://github.com/user-attachments/assets/e3cd5dd6-9f2c-4f6d-8b62-4639db0424ee)
+***
+## Página de pagamento
+![image](https://github.com/user-attachments/assets/47029433-d88b-4752-8a9c-6a0f8c3e6e04)
