@@ -76,7 +76,7 @@ RF8: Como investidor, avaliar a área de negócio.
 
 * 6: Como anunciante, quero poder ter uma dashboard com as informações dos meus anúncios, porque desejo saber o quanto a plataforma me ajuda a alcançar investidores.
 
-  Dado que eu seja um anunciante cadastrado na plataforma e com anúncios ativos, quando acessar minha dashboard de anúncios, então quero ter as informações sobre meus anúncios ativos, como visualizações, contatos e desempenho dos anúncios. 7: Como anunciante/investidor, quero poder utilizar um chat para entrar em contato com o outro membro da negociação, porque desejo fechar negócio com clareza das propostas.
+  Dado que eu seja um anunciante cadastrado na plataforma e com anúncios ativos, quando acessar minha dashboard de anúncios, então quero ter as informações sobre meus anúncios ativos, como visualizações, contatos e desempenho dos anúncios. 
 
 * 7: Como anunciante/investidor, quero poder utilizar um chat para entrar em contato com o outro membro da negociação, porque desejo fechar negócio com clareza das propostas.
 
