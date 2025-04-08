@@ -8,6 +8,8 @@ Durante a primeira etapa na plataforma, o usuário insere seus dados pessoais, s
 
 ![processo1](https://github.com/user-attachments/assets/4284593e-b4e8-4699-8560-2b24cb2e3c55)
 
+![Tabelas processo de Cadastro](https://github.com/user-attachments/assets/5d3d5c26-fb4c-42dd-8ba9-e4328e05a0d8)
+
 ## Processo de anuncio
 O anunciante, após se cadastrar na InnovationHub, pode criar um anúncio detalhado para destacar seu negócio ou ideia, evidenciando suas inovações e diferenciais no mercado. Para garantir visibilidade e alcançar potenciais investidores e compradores, ele paga uma taxa de publicação e um valor mensal para manter o anúncio ativo na plataforma.
 
