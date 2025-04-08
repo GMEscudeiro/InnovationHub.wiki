@@ -55,37 +55,37 @@ RF8: Como investidor, avaliar a área de negócio.
 ### História de Usuários
 * 1: Como anunciante, quero me cadastrar na plataforma, porque quero anunciar minha empresa para investidores.
 
-- Dado que eu seja um anunciante novo na plataforma, quando clicar para me cadastrar e inserir dados pessoais e da empresa válidos, então terei um perfil na plataforma.
+-Dado que eu seja um anunciante novo na plataforma, quando clicar para me cadastrar e inserir dados pessoais e da empresa válidos, então terei um perfil na plataforma.
 
 * 2: Como investidor, quero me cadastrar na plataforma, porque quero encontrar novos negócios e ideias para investir.
 
-- Dado que eu seja um investidor novo na plataforma, quando clicar para me cadastrar e inserir os dados pessoais e minhas áreas de interesse, então terei um perfil na plataforma.
+-Dado que eu seja um investidor novo na plataforma, quando clicar para me cadastrar e inserir os dados pessoais e minhas áreas de interesse, então terei um perfil na plataforma.
 
 * 3: Como investidor, quero ver um catálogo de anúncios, porque quero ter ampla escolha de negócios para escolher aquele que me trará lucro.
 
-- Dado que eu seja um investidor cadastrado na plataforma, quando eu clicar para ver os anúncios da plataforma, então terei o meu catálogo personalizado com negócios nas minhas áreas de interesse.
+-Dado que eu seja um investidor cadastrado na plataforma, quando eu clicar para ver os anúncios da plataforma, então terei o meu catálogo personalizado com negócios nas minhas áreas de interesse.
 
 * 4: Como anunciante, quero poder anunciar minha empresa/ideia, porque busco investidores que me ajudarão com meu negócio.
 
-- Dado que eu seja um anunciante cadastrado na plataforma, quando eu clicar para anunciar uma nova empresa/ideia e preencher com dados válidos, então terei um link para o pagamento da taxa de anúncio.
+-Dado que eu seja um anunciante cadastrado na plataforma, quando eu clicar para anunciar uma nova empresa/ideia e preencher com dados válidos, então terei um link para o pagamento da taxa de anúncio.
 
 * 5: Como anunciante, quero poder realizar o pagamento da taxa de anuncio, porque desejo manter meu anuncio ativo na plataforma.
 
-- Dado que eu seja um anunciante, quando clicar no link de pagamento da taxa e preencher com os meus dados de pagamento, então terei o meu anúncio criado e ativo na plataforma.
+-Dado que eu seja um anunciante, quando clicar no link de pagamento da taxa e preencher com os meus dados de pagamento, então terei o meu anúncio criado e ativo na plataforma.
 
 
 * 6: Como anunciante, quero poder ter uma dashboard com as informações dos meus anuncios, porque desejo saber o quanto a plataforma me ajuda a alcançar investidores.
 
-- Dado que eu seja um anunciante cadastrado na plataforma e com anuncios ativos, quando acessar minha dashboard de anuncios, então quero ter as informações sobre meus anuncios ativos, como visualizações, contatos e desempenho dos anuncios. 7: Como anunciante/investidor, quero poder utilizar um chat para entrar em contato com o outro membro da negociação, porque desejo fechar negócio com clareza das propostas.
+-Dado que eu seja um anunciante cadastrado na plataforma e com anuncios ativos, quando acessar minha dashboard de anuncios, então quero ter as informações sobre meus anuncios ativos, como visualizações, contatos e desempenho dos anuncios. 7: Como anunciante/investidor, quero poder utilizar um chat para entrar em contato com o outro membro da negociação, porque desejo fechar negócio com clareza das propostas.
 
 * 7: Como anunciante/investidor, quero poder utilizar um chat para entrar em contato com o outro membro da negociação, porque desejo fechar negócio com clareza das propostas.
 
-- Dado que eu seja um usuário na plataforma, quando acessar o chat da plataforma, então terei um espaço para conversar com outro membro da negociação e fechar um negócio.
+-Dado que eu seja um usuário na plataforma, quando acessar o chat da plataforma, então terei um espaço para conversar com outro membro da negociação e fechar um negócio.
 
 * 8: Como anunciante/investidor, quero avaliar o outro membro da negociação após fechar negócio, porque quero que os outros usuários possam saber da sua reputação.
 
-- Dado que eu seja um usuário na plataforma, quando terminar a negociação e acessar a tela de feedback e preencher com a minha avaliação, então a reputação do outro usuário será atualizada.
+-Dado que eu seja um usuário na plataforma, quando terminar a negociação e acessar a tela de feedback e preencher com a minha avaliação, então a reputação do outro usuário será atualizada.
 
 * 9: Como investidor, desejo avaliar a área de negócio na qual acabei de negociar, porque quero continuar recebendo ou não anúncios na mesma área.
 
-- Dado que eu seja um investidor, quando terminar a negociação e acessar a tela de feedback e preencher com a minha avaliação, então a plataforma passará a considerar a minha avaliação.
+-Dado que eu seja um investidor, quando terminar a negociação e acessar a tela de feedback e preencher com a minha avaliação, então a plataforma passará a considerar a minha avaliação.
