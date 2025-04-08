@@ -15,13 +15,20 @@ O anunciante, após se cadastrar na InnovationHub, pode criar um anúncio detalh
 
 ![anuncio](https://github.com/user-attachments/assets/b13b04e7-c720-4839-9754-4f33711fec83)
 
+![Tabelas processo de Anuncio](https://github.com/user-attachments/assets/524cf58c-bfde-4c44-9bf5-af969d1639b4)
+
 ## Processo de comunicação 
 Anunciantes e investidores com interesses semelhantes podem se conectar diretamente através do chat integrado da InnovationHub. Essa ferramenta facilita a comunicação em tempo real, permitindo negociações ágeis, troca de informações e fechamento de parcerias de eficiente.
 
 ![comunicacao](https://github.com/user-attachments/assets/9627638d-cc88-44f9-9496-f772a7d8204e)
 
+![Tabelas processo de Comunicação](https://github.com/user-attachments/assets/6bbd2394-0193-4aac-8e98-647efe0aca9f)
+
 ## Processo de feedback
 Após o término do contato, os usuários avaliam sua experiência e o interesse em futuras negociações na mesma área ou com o outro participante. Essa avaliação é essencial para que a InnovationHub aprimore continuamente suas recomendações, ajustando o algoritmo para conectar cada usuário a oportunidades ainda mais alinhadas ao seu perfil e interesses. Dessa forma, garantimos conexões estratégicas e maior assertividade nas negociações, impulsionando o crescimento dos negócios na plataforma
 
 ![feedback](https://github.com/user-attachments/assets/489f0f1b-c85f-4f37-a83d-9776caeb793d)
+
+![Tabelas processo de Feedback](https://github.com/user-attachments/assets/be10bd9c-5f64-49a1-b368-61e139bfc6da)
+![Tabelas processo de Feedback](https://github.com/user-attachments/assets/fbce2dbf-c346-4d94-bd05-aee589ea5f20)
 
